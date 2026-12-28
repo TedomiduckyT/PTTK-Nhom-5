@@ -3,6 +3,6 @@
 - Nguyễn Tiến Đức - KT
 - Nguyễn Quang Đức - DL
 - Nguyễn Long Khánh - YC
-- Vũ Phú Thịnh - Bm
+- Vũ Phú Thịnh - BM
 - Tô Xuân Thắng - CN
 -  Phạm Nguyễn Xuân Trường - TL
